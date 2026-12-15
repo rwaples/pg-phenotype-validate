@@ -11,7 +11,7 @@
 [workspace]
 name = "pg-phenotype-validate"
 channels = ["conda-forge"]
-platforms = ["linux-64"]
+platforms = ["linux-64", "linux-aarch64", "osx-arm64"]
 requires-pixi = ">=0.84.1,<0.85"
 
 [dependencies]
